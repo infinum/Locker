@@ -1,6 +1,6 @@
 PODS:
-  - Locker (3.3.0)
-  - Locker/Tests (3.3.0)
+  - Locker (3.3.1)
+  - Locker/Tests (3.3.1)
 
 DEPENDENCIES:
   - Locker (from `../Locker.podspec`)
@@ -11,7 +11,7 @@ EXTERNAL SOURCES:
     :path: "../Locker.podspec"
 
 SPEC CHECKSUMS:
-  Locker: 902f44eb4f46db98a20d32872fffdf3d9d78d988
+  Locker: 5a0fd3722da590f849dc3224b5d68342743fe2a2
 
 PODFILE CHECKSUM: a000df5bd365bd9e2fab6d4104f568fc7f1f439d
 
